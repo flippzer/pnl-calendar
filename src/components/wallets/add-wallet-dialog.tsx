@@ -94,7 +94,7 @@ export function AddWalletDialog({
             <Label htmlFor="wallet-address">Wallet Address</Label>
             <Input
               id="wallet-address"
-              placeholder="e.g. 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+              placeholder="e.g. So11111111111111111111111111111111111111112"
               value={address}
               onChange={(e) => {
                 setAddress(e.target.value);
